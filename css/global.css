@@ -15,7 +15,7 @@
   --background-tertiary-color: #A1BBA2;
 
   --text-primary-color: #222222;
-  --text-secundary-color: #FEFEFE;
+  --text-secondary-color: #FEFEFE;
 
   --title-weigth: 700;
   --text-weigt: 400;
@@ -36,4 +36,8 @@ button {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
 }

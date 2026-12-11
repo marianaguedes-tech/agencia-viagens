@@ -5,7 +5,9 @@ header {
   justify-content: space-between;
   align-items: flex-start;
   padding: 38px 48px;
-}
+  position: relative;
+
+  }
 
 .logo {
   display: inline-block;
@@ -17,9 +19,29 @@ header {
   margin-top: 24px;
 }
 
+/* ESTILO DO HAMBURGUER MENU */
 input[type="checkbox"]:checked ~ nav {
-    display: block;
+  display: block;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background-color: var(--background-tertiary-color);
 }
+
 nav {
   display: none;
+}
+
+.list-menu {
+    list-style: none;
+}
+
+.list-menu li {
+    margin: 16px 0;
+}
+
+.list-menu li a {
+    color: var(--text-secondary-color);
+    text-decoration: none;
 }
