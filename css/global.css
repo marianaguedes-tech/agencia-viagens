@@ -7,15 +7,15 @@
 }
 
 :root {
-  --primary-color: #8f0101;
-  --secondary-color: #b81515;
+  --primary-color: #C2A49C;
+  --secondary-color: #F6E4E2;
 
-  --background-primary-color: #ffffff;
-  --background-secondary-color: #f5f5f5;
-  --background-tertiary-color: #000000;
+  --background-primary-color: #FEFEFE;
+  --background-secondary-color: #F5F5F5;
+  --background-tertiary-color: #A1BBA2;
 
   --text-primary-color: #222222;
-  --text-secundary-color: #ffffff;
+  --text-secundary-color: #FEFEFE;
 
   --title-weigth: 700;
   --text-weigt: 400;
