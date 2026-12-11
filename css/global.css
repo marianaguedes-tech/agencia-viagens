@@ -1,0 +1,45 @@
+/* CONFIGURAÇÃO GERAL */
+@font-face {
+  font-family: "Montserrat";
+  src: url(../fonts/Montserrat-VariableFont_wght.ttf);
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --primary-color: #C2A49C;
+  --secondary-color: #F6E4E2;
+
+  --background-primary-color: #FEFEFE;
+  --background-secondary-color: #F5F5F5;
+  --background-tertiary-color: #A1BBA2;
+
+  --text-primary-color: #222222;
+  --text-secondary-color: #FEFEFE;
+
+  --title-weigth: 700;
+  --text-weigt: 400;
+  --menu-text-weigt: 500;
+}
+
+/* CSS RESET */
+body,
+img,
+p,
+fieldset,
+legend,
+label,
+input,
+select,
+textarea,
+button {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+}
+
+
