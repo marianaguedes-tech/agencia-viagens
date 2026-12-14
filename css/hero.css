@@ -5,10 +5,10 @@
   background-size: cover;
 }
 
-.hero h2 {
+.hero h3 {
   padding: 88px 24px;
   margin: 0px;
-  font-weight: 400;
+  font-weight: var(--text-weigt);
   font-size: 20px;
   line-height: 32px;
   text-align: center;
@@ -20,7 +20,7 @@
     background-image: url(../img/tablet/banner-tablet.png);
     background-size: cover;
   }
-  .hero h2 {
+  .hero h3 {
     padding: 88px 60px;
     font-size: 32px;
   }
@@ -32,7 +32,7 @@
     background-image: url(../img/desktop/banner-desktop.png);
     background-size: cover;
   }
-  .hero h2 {
+  .hero h3 {
     padding: 104px 120px;
     font-size: 32px;
   }

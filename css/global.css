@@ -15,12 +15,12 @@
 
 
 :root {
-  --primary-color: #C2A49C;
-  --secondary-color: #F6E4E2;
+  --primary-color: #154E5A;
+  --secondary-color: #2A8C92;
 
   --background-primary-color: #FEFEFE;
   --background-secondary-color: #F5F5F5;
-  --background-tertiary-color: #A1BBA2;
+  --background-tertiary-color: #C79B5E;
 
   --text-primary-color: #222222;
   --text-secondary-color: #FEFEFE;
@@ -48,6 +48,29 @@ button {
 
 body {
   font-family: "Montserrat-regular", sans-serif;
+  color: var(--text-primary-color);
 }
 
+.section-title h2{
+  font-family: "Montserrat-bold", sans-serif;
+  margin: 0px;
+  font-size: 28px;
+  text-align: center;
 
+}
+
+.section-title hr{
+  width: 180px;
+  height: 4px;
+  background-color: var(--secondary-color);
+  border: none;
+  margin: 16px auto 32px;
+  
+}
+
+@media screen and (min-width: 768px) {
+  .section-title h2{
+  font-size: 32px;
+}
+  
+}
