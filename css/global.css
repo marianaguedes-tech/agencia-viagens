@@ -1,10 +1,18 @@
 /* CONFIGURAÇÃO GERAL */
 @font-face {
-  font-family: "Montserrat";
-  src: url(../fonts/Montserrat-VariableFont_wght.ttf);
+  font-family: "Montserrat-bold";
+  src: url(../fonts/Montserrat-Bold.ttf) format("truetype");
   font-style: normal;
   font-display: swap;
 }
+
+@font-face {
+  font-family: "Montserrat-regular";
+  src: url(../fonts/Montserrat-Regular.ttf) format("truetype");
+  font-style: normal;
+  font-display: swap;
+}
+
 
 :root {
   --primary-color: #C2A49C;
@@ -39,7 +47,7 @@ button {
 }
 
 body {
-  font-family: "Montserrat", sans-serif;
+  font-family: "Montserrat-regular", sans-serif;
 }
 
 
