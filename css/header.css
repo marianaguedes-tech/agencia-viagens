@@ -15,11 +15,11 @@ header {
 }
 
 .img-mobile {
-    display: block;
+  display: block;
 }
 
 .img-desktop {
-    display: none;
+  display: none;
 }
 
 .navigation-menu {
@@ -78,20 +78,20 @@ nav {
 
 /* DESKTOP */
 @media screen and (min-width: 1440px) {
-    header {
-        padding: 38px 120px;
-    }
-    .logo {
-        width: 260px;
-        height: 64px;
-    }
-    .img-desktop{
-        display: block;
-    }
-    .img-mobile {
-        display: none;
-    }
-    .navigation-menu a:hover {
-        color: var(--primary-color)
-    }
+  header {
+    padding: 38px 120px;
+  }
+  .logo {
+    width: 260px;
+    height: 64px;
+  }
+  .img-desktop {
+    display: block;
+  }
+  .img-mobile {
+    display: none;
+  }
+  .navigation-menu a:hover {
+    color: var(--primary-color);
+  }
 }

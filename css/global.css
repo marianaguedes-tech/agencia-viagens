@@ -13,21 +13,20 @@
   font-display: swap;
 }
 
-
 :root {
-  --primary-color: #154E5A;
-  --secondary-color: #2A8C92;
+  --primary-color: #154e5a;
+  --secondary-color: #2a8c92;
 
-  --background-primary-color: #FEFEFE;
-  --background-secondary-color: #F5F5F5;
-  --background-tertiary-color: #C79B5E;
+  --background-primary-color: #fefefe;
+  --background-secondary-color: #f5f5f5;
+  --background-tertiary-color: #c79b5e;
 
   --text-primary-color: #222222;
-  --text-secondary-color: #FEFEFE;
+  --text-secondary-color: #fefefe;
 
-  --title-weigth: 700;
-  --text-weigt: 400;
-  --menu-text-weigt: 500;
+  --title-weight: 700;
+  --text-weight: 400;
+  --menu-text-weight: 500;
 }
 
 /* CSS RESET */
@@ -51,26 +50,47 @@ body {
   color: var(--text-primary-color);
 }
 
-.section-title h2{
+.section-title h2 {
   font-family: "Montserrat-bold", sans-serif;
   margin: 0px;
   font-size: 28px;
   text-align: center;
-
 }
 
-.section-title hr{
+.section-title hr {
   width: 180px;
   height: 4px;
   background-color: var(--secondary-color);
   border: none;
   margin: 16px auto 32px;
-  
+}
+
+.button {
+  /* BOTÃO */
+  display: inline-block;
+  text-decoration: none;
+  width: 280px;
+  height: 64px;
+  border-radius: 8px;
+  background-color: var(--secondary-color);
+  margin: 24px 0 0;
+  /* TEXTO */
+  font-family: "Montserrat-bold", sans-serif;
+  font-weight: var(--title-weight);
+  text-align: center;
+  font-size: 20px;
+  line-height: 64px;
+  color: var(--text-secondary-color);
 }
 
 @media screen and (min-width: 768px) {
-  .section-title h2{
-  font-size: 32px;
+  .section-title h2 {
+    font-size: 32px;
+  }
 }
-  
+
+@media screen and (min-width: 1440px) {
+  .button:hover {
+    background-color: var(--primary-color);
+  }
 }
