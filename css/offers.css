@@ -1,0 +1,92 @@
+.offers-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.card {
+  color: var(--text-secondary-color);
+  background-color: black;
+  width: 312px;
+  height: 288px;
+  padding: 24px 16px;
+  box-sizing: border-box;
+  border-radius: 16px;
+  text-align: center;
+}
+
+.card header {
+  display: block;
+  background-color: transparent;
+  position: static;
+  padding: 0;
+}
+
+.card header p {
+  font-size: 20px;
+  font-weight: var(--text-weight);
+}
+
+.card header h3 {
+  font-family: "Montserrat-bold", sans-serif;
+  font-size: 40px;
+  font-weight: var(--title-weight);
+  margin: 8px auto 0;
+}
+
+.card header h4 {
+  font-family: "Montserrat-bold", sans-serif;
+  font-size: 32px;
+  font-weight: var(--title-weight);
+  margin: 24px auto 24px;
+}
+
+/* BACKGROUND DOS CARD */
+.card.japao {
+  background: url(../img/mobile/japao.png) no-repeat;
+  background-size: cover;
+}
+
+.card.san-andreas {
+  background: url(../img/mobile/san-andreas.png) no-repeat;
+  background-size: cover;
+}
+
+.card.paraiba {
+  background: url(../img/mobile/paraiba.png) no-repeat;
+  background-size: cover;
+}
+
+.card.manaus {
+  background: url(../img/mobile/manaus.png) no-repeat;
+  background-size: cover;
+}
+
+@media screen and (min-width: 768px) {
+  .offers-card {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .card {
+    width: 588px;
+    height: 308px;
+  }
+  .card header h3 {
+    font-size: 48px;
+  }
+
+  .card header h4 {
+    font-size: 40px;
+  }
+  
+  .offers-card {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
