@@ -11,10 +11,9 @@
 
 .card header {
   display: block;
-  background-color:  transparent;
+  background-color: transparent;
   position: static;
   padding: 0;
-  
 }
 
 .card header p {
@@ -34,4 +33,18 @@
   font-size: 32px;
   font-weight: var(--title-weight);
   margin: 24px 0 0;
+}
+
+@media screen and (min-width: 1440px) {
+  .card {
+    width: 588px;
+    height: 308px;
+  }
+  .card header h3 {
+    font-size: 48px;
+  }
+
+  .card header h4 {
+    font-size: 40px;
+  }
 }
