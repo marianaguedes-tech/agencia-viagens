@@ -1,3 +1,10 @@
+.offers-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
 .card {
   color: var(--text-secondary-color);
   background-color: black;
@@ -56,6 +63,14 @@
   background-size: cover;
 }
 
+@media screen and (min-width: 768px) {
+  .offers-card {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
 @media screen and (min-width: 1440px) {
   .card {
     width: 588px;
@@ -67,5 +82,11 @@
 
   .card header h4 {
     font-size: 40px;
+  }
+  
+  .offers-card {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
   }
 }
