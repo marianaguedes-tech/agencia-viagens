@@ -73,7 +73,6 @@ body {
   height: 64px;
   border-radius: 8px;
   background-color: var(--secondary-color);
-  margin: 24px 0 0;
   /* TEXTO */
   font-family: "Montserrat-bold", sans-serif;
   font-weight: var(--title-weight);

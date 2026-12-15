@@ -25,14 +25,14 @@
   font-family: "Montserrat-bold", sans-serif;
   font-size: 40px;
   font-weight: var(--title-weight);
-  margin: 8px 0 0;
+  margin: 8px auto 0;
 }
 
 .card header h4 {
   font-family: "Montserrat-bold", sans-serif;
   font-size: 32px;
   font-weight: var(--title-weight);
-  margin: 24px 0 0;
+  margin: 24px auto 24px;
 }
 
 @media screen and (min-width: 1440px) {
