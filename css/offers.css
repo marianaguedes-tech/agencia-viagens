@@ -35,6 +35,27 @@
   margin: 24px auto 24px;
 }
 
+/* BACKGROUND DOS CARD */
+.card.japao {
+  background: url(../img/mobile/japao.png) no-repeat;
+  background-size: cover;
+}
+
+.card.san-andreas {
+  background: url(../img/mobile/san-andreas.png) no-repeat;
+  background-size: cover;
+}
+
+.card.paraiba {
+  background: url(../img/mobile/paraiba.png) no-repeat;
+  background-size: cover;
+}
+
+.card.manaus {
+  background: url(../img/mobile/manaus.png) no-repeat;
+  background-size: cover;
+}
+
 @media screen and (min-width: 1440px) {
   .card {
     width: 588px;
