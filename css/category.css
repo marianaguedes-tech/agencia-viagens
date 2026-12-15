@@ -1,3 +1,7 @@
+.category {
+  margin-bottom: 88px;
+}
+
 .category-grid {
   display: flex;
   flex-direction: column;
