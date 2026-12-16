@@ -1,0 +1,120 @@
+.items header {
+  display: block;
+  background-color: transparent;
+  position: static;
+  padding: 0;
+}
+
+.destination .section-title h2 {
+  margin: 88px auto 16px;
+  width: 200px;
+}
+
+.img-item-japao {
+  width: 312px;
+  height: 360px;
+  background-image: url(../img/mobile/tokyo.jpg);
+  margin: 0 auto;
+}
+
+.img-item-osaka {
+  width: 312px;
+  height: 360px;
+  background-image: url(../img/mobile/osaka.jpg);
+  margin: 0 auto;
+}
+
+.items h5 {
+  font-family: "Montserrat-bold", sans-serif;
+  font-size: 20px;
+  font-weight: var(--title-weight);
+  padding: 24px;
+  margin: 0;
+}
+
+.items p {
+  padding: 0 24px;
+  font-weight: var(--text-weight);
+  font-size: 20px;
+  line-height: 32px;
+}
+
+.items .button {
+  margin: 24px auto 40px;
+  display: block;
+}
+
+@media screen and (min-width: 768px) {
+  .destination .section-title h2 {
+    width: 100%;
+  }
+
+  .img-item-japao {
+    width: 648px;
+    height: 452px;
+    background-image: url(../img/tablet/tokyo.jpg);
+  }
+
+  .img-item-osaka {
+    width: 648px;
+    height: 452px;
+    background-image: url(../img/tablet/osaka.jpg);
+  }
+
+  .items h5 {
+    margin: 24px 60px 24px;
+    padding: 0;
+    font-size: 28px;
+  }
+  .items p {
+    margin: 0 60px;
+    padding: 0;
+  }
+  .items .button {
+    margin: 24px 60px 40px;
+    display: block;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .items header {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+  }
+  .img-item-japao {
+    width: 588px;
+    height: 452px;
+    background-image: url(../img/tablet/tokyo.jpg);
+  }
+
+  .destination-items {
+    display: flex;
+    flex-direction: row;
+    width: 1200px;
+    box-sizing: border-box;
+    gap: 24px;
+    justify-content: center;
+    margin: 0 auto;
+  }
+
+  .img-item-osaka {
+    width: 588px;
+    height: 452px;
+    background-image: url(../img/tablet/osaka.jpg);
+  }
+  .items h5 {
+    margin: 24px 0 24px;
+    padding: 0;
+    font-size: 28px;
+  }
+  .items p {
+    margin: 0;
+    padding: 0;
+  }
+  .items .button {
+    margin: 24px 0 40px;
+    display: block;
+  }
+}

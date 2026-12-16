@@ -83,10 +83,13 @@
   .card header h4 {
     font-size: 40px;
   }
-  
+
   .offers-card {
     flex-direction: row;
     flex-wrap: wrap;
     justify-content: center;
+    gap: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
   }
 }
