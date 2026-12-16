@@ -3,6 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- DESCIÇÃO DO SITE -->
+    <meta
+      name="description"
+      content="Jornada Viagens: agência de viagens com ofertas semanais de hotel e aéreo, pacotes nacionais e internacionais, transfer, seguro viagem e destinos populares."
+    />
 
     <!-- FAVICON -->
     <link rel="icon" href="./img/simbolo_black.png" />
@@ -13,8 +18,12 @@
   </head>
   <body>
     <!-- CABEÇALHO -->
-    <header>
-      <a href="index.html" title="Ir para a página inicial">
+    <header aria-label="Cabeçalho principal">
+      <a
+        href="index.html"
+        title="Ir para a página inicial"
+        aria-label="Jornada Viagens — Página inicial"
+      >
         <img
           class="img-mobile"
           src="./img/simbolo_white.png"
@@ -29,8 +38,8 @@
 
       <!-- BOTÃO HAMBURGUER -->
       <div class="navigation-menu">
-        <label for="menu">
-          <img src="img/menu.png" alt="menu" />
+        <label for="menu" aria-label="Abrir ou fechar menu de navegação">
+          <img src="img/menu.png" alt="Ícone de menu" />
         </label>
         <input type="checkbox" id="menu" hidden />
 
@@ -67,10 +76,10 @@
     </header>
 
     <!-- HERO -->
-    <section class="hero">
+    <section class="hero" aria-label="Apresentação da Jornada Viagens">
       <div
         class="hero-img"
-        alt="Pequena canoa com estabilizadores remada por uma pessoa em um rio de águas verde-azuladas cercado por coqueiros"
+        aria-label="Pequena canoa com estabilizadores remada por uma pessoa em um rio de águas verde-azuladas cercado por coqueiros"
       ></div>
 
       <h3>
@@ -81,7 +90,7 @@
     </section>
 
     <!-- OFERTAS -->
-    <section class="offers">
+    <section class="offers" aria-labelledby="titulo-ofertas">
       <div class="section-title">
         <h2>Ofertas da Semana</h2>
         <hr />
@@ -97,7 +106,13 @@
             <span><h4>R$ 7500</h4></span>
 
             <footer>
-              <a href="#" class="button">Ver detalhes</a>
+              <a
+                href="#"
+                class="button"
+                target="_blank"
+                title="Ver detalhes da oferta para o Japão"
+                >Ver detalhes</a
+              >
             </footer>
           </header>
         </article>
@@ -110,7 +125,13 @@
             <span><h4>R$ 3000</h4></span>
 
             <footer>
-              <a href="#" class="button">Ver detalhes</a>
+              <a
+                href="#"
+                class="button"
+                target="_blank"
+                title="Ver detalhes da oferta para San Andreas"
+                >Ver detalhes</a
+              >
             </footer>
           </header>
         </article>
@@ -123,7 +144,13 @@
             <span><h4>R$ 1500</h4></span>
 
             <footer>
-              <a href="#" class="button">Ver detalhes</a>
+              <a
+                href="#"
+                class="button"
+                target="_blank"
+                title="Ver detalhes da oferta para a Paraíba"
+                >Ver detalhes</a
+              >
             </footer>
           </header>
         </article>
@@ -136,7 +163,13 @@
             <span><h4>R$ 2000</h4></span>
 
             <footer>
-              <a href="#" class="button">Ver detalhes</a>
+              <a
+                href="#"
+                class="button"
+                target="_blank"
+                title="Ver detalhes da oferta para Manaus"
+                >Ver detalhes</a
+              >
             </footer>
           </header>
         </article>
@@ -144,7 +177,7 @@
     </section>
 
     <!-- CATEGORIA -->
-    <section class="category">
+    <section class="category" aria-labelledby="titulo-categoria">
       <div class="section-title">
         <h2>Busque por Categoria</h2>
         <hr />
@@ -152,48 +185,64 @@
 
       <div class="category-grid">
         <article class="category-card">
-          <a href="#" class="category-link">
+          <a
+            href="#"
+            class="category-link"
+            target="_blank"
+            title="Ver pacotes nacionais"
+          >
             <img
               src="img/mobile/icone-pacotes-nacionais.png"
               alt="Ícone de caminhante com mochila para Pacotes Nacionais"
               class="category-icon"
-              title="Ver pacotes nacionais"
             />
             <h5>Pacotes Nacionais</h5>
           </a>
         </article>
 
         <article class="category-card">
-          <a href="#" class="category-link">
+          <a
+            href="#"
+            class="category-link"
+            target="_blank"
+            title="Ver pacotes internacionais"
+          >
             <img
               src="img/mobile/icone-pacotes-interacionais.png"
-              alt="Ícone de caminhante com mochila para Pacotes Nacionais"
+              alt="Ícone de caminhante com mochila para Pacotes Internacionais"
               class="category-icon"
-              title="Ver pacotes internacionais"
             />
             <h5>Pacotes Internacionais</h5>
           </a>
         </article>
 
         <article class="category-card">
-          <a href="#" class="category-link">
+          <a
+            href="#"
+            class="category-link"
+            target="_blank"
+            title="Ver opções de transfer"
+          >
             <img
               src="img/mobile/icone-transfer.png"
               alt="Ícone de caminhante com mochila para Pacotes Nacionais"
               class="category-icon"
-              title="Ver opções de transfer"
             />
             <h5>Transfer</h5>
           </a>
         </article>
 
         <article class="category-card">
-          <a href="#" class="category-link">
+          <a
+            href="#"
+            class="category-link"
+            target="_blank"
+            title="Ver planos de seguro viagem"
+          >
             <img
               src="img/mobile/icone-seguro-viagem.png"
               alt="Ícone de caminhante com mochila para Pacotes Nacionais"
               class="category-icon"
-              title="Ver planos de seguro viagem"
             />
             <h5>Seguro Viagem</h5>
           </a>
@@ -202,7 +251,7 @@
     </section>
 
     <!-- DESTINOS -->
-    <section class="destination">
+    <section class="destination" aria-labelledby="titulo-destinos">
       <div class="section-title">
         <h2>Destinos Populares</h2>
         <hr />
@@ -212,7 +261,10 @@
       <div class="destination-items">
         <article class="items">
           <header>
-            <div class="img-item-japao"></div>
+            <div
+              class="img-item-japao"
+              aria-label="Vista urbana de Tóquio com arquitetura moderna e tradicional no Japão"
+            ></div>
           </header>
 
           <h5>Tokyo</h5>
@@ -224,32 +276,47 @@
           </p>
 
           <footer>
-            <a href="#" class="button">Ver detalhes</a>
+            <a
+              href="#"
+              class="button"
+              target="_blank"
+              title="Ver detalhes sobre o destino Tokyo"
+              >Ver detalhes</a
+            >
           </footer>
         </article>
 
         <article class="items">
           <header>
-            <div class="img-item-osaka"></div>
+            <div
+              class="img-item-osaka"
+              aria-label="Paisagem urbana de Osaka com movimento e construções características no Japão"
+            ></div>
           </header>
 
           <h5>Osaka</h5>
 
           <p>
-            Osaka é uma cidade agitada e moderna no Japãos. A cidade é famosa
-            por sua gastronomia deliciosa e por ser um excelente ponto de
-            partida para explorar outras cidades japonesas próximas.
+            Osaka é uma cidade agitada e moderna no Japão. A cidade é famosa por
+            sua gastronomia deliciosa e por ser um excelente ponto de partida
+            para explorar outras cidades japonesas próximas.
           </p>
 
           <footer>
-            <a href="#" class="button">Ver detalhes</a>
+            <a
+              href="#"
+              class="button"
+              target="_blank"
+              title="Ver detalhes sobre o destino Osaka"
+              >Ver detalhes</a
+            >
           </footer>
         </article>
       </div>
     </section>
 
     <!-- PAGAMENTO -->
-    <section class="payment">
+    <section class="payment" aria-labelledby="titulo-pagamento">
       <div class="section-title">
         <h2>Condições de Pagamento</h2>
         <hr />
@@ -266,15 +333,24 @@
         </div>
         <!-- SESSAO IMAGEM -->
         <div class="img-content">
-          <div class="img-bag"></div>
-          <div class="img-passport"></div>
-          <div class="img-people"></div>
+          <div
+            class="img-bag"
+            aria-label="Mala de viagem pronta para embarque"
+          ></div>
+          <div
+            class="img-passport"
+            aria-label="Passaporte e documentos de viagem"
+          ></div>
+          <div
+            class="img-people"
+            aria-label="Viajantes sorrindo durante a viagem"
+          ></div>
         </div>
       </div>
     </section>
 
     <!-- DEPOIMENTO -->
-    <section class="testimonials">
+    <section class="testimonials" aria-labelledby="titulo-depoimentos">
       <div class="section-title">
         <h2>Depoimentos</h2>
         <hr />
@@ -297,12 +373,12 @@
             />
             <div class="profile-content">
               <h6>Talita Villas Boas</h6>
-              <div class="rating">
-                <span class="star">★</span>
-                <span class="star">★</span>
-                <span class="star">★</span>
-                <span class="star">★</span>
-                <span class="star">★</span>
+              <div class="rating" aria-label="Avaliação: 5 de 5 estrelas">
+                <span class="star" aria-hidden="true">★</span>
+                <span class="star" aria-hidden="true">★</span>
+                <span class="star" aria-hidden="true">★</span>
+                <span class="star" aria-hidden="true">★</span>
+                <span class="star" aria-hidden="true">★</span>
               </div>
             </div>
           </footer>
@@ -324,12 +400,12 @@
             />
             <div class="profile-content">
               <h6>Amari Salin</h6>
-              <div class="rating">
-                <span class="star">★</span>
-                <span class="star">★</span>
-                <span class="star">★</span>
-                <span class="star">★</span>
-                <span class="star">★</span>
+              <div class="rating" aria-label="Avaliação: 5 de 5 estrelas">
+                <span class="star" aria-hidden="true">★</span>
+                <span class="star" aria-hidden="true">★</span>
+                <span class="star" aria-hidden="true">★</span>
+                <span class="star" aria-hidden="true">★</span>
+                <span class="star" aria-hidden="true">★</span>
               </div>
             </div>
           </footer>
@@ -350,12 +426,12 @@
             />
             <div class="profile-content">
               <h6>Lauro B. Matos</h6>
-              <div class="rating">
-                <span class="star">★</span>
-                <span class="star">★</span>
-                <span class="star">★</span>
-                <span class="star">★</span>
-                <span class="star">★</span>
+              <div class="rating" aria-label="Avaliação: 5 de 5 estrelas">
+                <span class="star" aria-hidden="true">★</span>
+                <span class="star" aria-hidden="true">★</span>
+                <span class="star" aria-hidden="true">★</span>
+                <span class="star" aria-hidden="true">★</span>
+                <span class="star" aria-hidden="true">★</span>
               </div>
             </div>
           </footer>
@@ -364,41 +440,56 @@
     </section>
 
     <!-- RODAPE -->
-    <footer class="footer">
-      <div
-        class="footer-img"
-        alt="Vista panorâmica de encosta com casas de telhados laranjados, muralhas e águas azul-turquesa"
-      ></div>
+    <div
+      class="footer-img"
+      aria-label="Vista panorâmica de encosta com casas de telhados laranjados, muralhas e águas azul-turquesa"
+    ></div>
+    <footer class="footer" aria-label="Rodapé da Jornada Viagens">
+      <div class="footer-main">
+        <div class="footer-content">
+          <img
+            class="footer-logo"
+            src="./img/logo-branco-com-tagline.png"
+            alt="Jornada Viagens — logotipo com ícone de bússola"
+          />
+          <div class="footer-info">
+            <p>Horário de atendimento: 08h - 20h (Segunda a Sábado)</p>
 
-      <section>
-        <img
-          class="footer-logo"
-          src="./img/logo-branco-com-tagline.png"
-          alt="Jornada Viagens — logotipo com ícone de bússola"
-        />
-
-        <div class="footer-info">
-          <p>Horário de atendimento: 08h - 20h (Segunda a Sábado)</p>
-
-          <p>Desenvolvido por Alura. Projeto fictício sem fins comerciais.</p>
+            <p>Desenvolvido por Alura. Projeto fictício sem fins comerciais.</p>
+          </div>
         </div>
 
         <div class="footer-social">
           <p>Acesse nossas redes:</p>
 
-          <a href="#">
+          <a
+            href="#"
+            target="_blank"
+            aria-label="Falar pelo WhatsApp da Jornada Viagens"
+            title="Falar pelo WhatsApp"
+          >
             <img src="img/whatsapp-PNG.png" alt="Ícone do WhatsApp" />
           </a>
 
-          <a href="#">
+          <a
+            href="#"
+            target="_blank"
+            aria-label="Visitar o Instagram da Jornada Viagens"
+            title="Visitar o Instagram do Jornada Viagens"
+          >
             <img src="img/instragam-PNG.png" alt="Ícone do Instagram" />
           </a>
 
-          <a href="#">
+          <a
+            href="#"
+            target="_blank"
+            aria-label="Visitar o Twitter da Jornada Viagens"
+            title="Visitar o Twitter do Jornada Viagens"
+          >
             <img src="img/twiter-PNG.png" alt="Ícone do Twitter" />
           </a>
         </div>
-      </section>
+      </div>
     </footer>
   </body>
 </html>
