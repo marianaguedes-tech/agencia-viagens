@@ -24,7 +24,7 @@
   margin: 0 auto;
 }
 
-.items h5 {
+.items h3 {
   font-family: "Montserrat-bold", sans-serif;
   font-size: 20px;
   font-weight: var(--title-weight);
@@ -61,7 +61,7 @@
     background-image: url(../img/tablet/osaka.jpg);
   }
 
-  .items h5 {
+  .items h3 {
     margin: 24px 60px 24px;
     padding: 0;
     font-size: 28px;
@@ -104,7 +104,7 @@
     height: 452px;
     background-image: url(../img/tablet/osaka.jpg);
   }
-  .items h5 {
+  .items h3 {
     margin: 24px 0 24px;
     padding: 0;
     font-size: 28px;
