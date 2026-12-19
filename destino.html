@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- FAVICON -->
+    <link rel="icon" href="./img/simbolo_white.png" />
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <title>Pacotes de viagem</title>
+  </head>
+
+  <body>
+    <!-- CABEÇALHO -->
+    <header aria-label="Cabeçalho principal">
+      <a
+        href="index.html"
+        title="Ir para a página inicial"
+        aria-label="Jornada Viagens — Página inicial"
+      >
+        <img
+          class="img-mobile"
+          src="./img/simbolo_white.png"
+          alt="Jornada - Agência de viagens (ícone de bússola na cor branca) - Página inicial"
+        />
+        <img
+          class="img-desktop"
+          src="./img/logo-branco-com-tagline.png"
+          alt="Jornada - Agência de viagens - Página inicial"
+        />
+      </a>
+
+      <!-- BOTÃO HAMBURGUER -->
+      <div class="navigation-menu">
+        <label for="menu" aria-label="Abrir ou fechar menu de navegação">
+          <img src="img/menu.png" alt="Ícone de menu" />
+        </label>
+        <input type="checkbox" id="menu" hidden />
+
+        <!-- OPÇÕES DO BOTÃO HAMBURGUER -->
+        <nav aria-label="Menu principal">
+          <ul class="list-menu">
+            <li>
+              <a
+                href="blog.html"
+                target="_blank"
+                title="Ler dicas e roteiros no blog de viagens"
+                >Blog</a
+              >
+            </li>
+            <li>
+              <a
+                class="active"
+                href="destino.html"
+                target="_blank"
+                title="Explorar pacotes de viagens e promoções"
+                >Pacote de viagem</a
+              >
+            </li>
+            <li>
+              <a
+                href="contato.html"
+                target="_blank"
+                title="Entrar em contato e solicitar orçamento"
+                >Contato</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero" aria-label="Pagina do pacotes de viagens">
+        <div
+          class="travel-packages-hero-img"
+          role="img"
+          aria-label="Vista aérea da encosta íngreme e nevada do Monte Fuji sob um céu azul-escuro"
+        >
+          <div>
+            <h1>Conheça o Japão!</h1>
+            <hr />
+
+            <p>
+              A Jornada possui o pacote perfeito para seu estilo e orçamento!
+              Conheça as belas paisagens e a cultura milenar deste belo país!
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- DESTINOS -->
+      <section class="destination" aria-labelledby="titulo-destinos">
+        <div class="section-title">
+          <h2>Destinos da Excursão</h2>
+          <hr />
+        </div>
+
+        <!-- OPCOES DE DESTINOS  -->
+        <div class="destination-items">
+          <article class="items">
+            <header>
+              <div
+                class="img-item-japao"
+                role="img"
+                aria-label="Vista urbana de Tóquio com arquitetura moderna e tradicional no Japão"
+              ></div>
+            </header>
+
+            <h3>Tokyo</h3>
+
+            <p>
+              Tóquio é uma cidade vibrante e cosmopolita, com seus templos
+              históricos, museus de arte moderna e arranha-céus icônicos. Não
+              perca a chance de mergulhar em sua atmosfera fascinante.
+            </p>
+
+            <footer>
+              <a
+                href="#"
+                class="button"
+                target="_blank"
+                title="Ver detalhes sobre o destino Tokyo"
+                >Ver detalhes</a
+              >
+            </footer>
+          </article>
+
+          <article class="items">
+            <header>
+              <div
+                class="img-item-osaka"
+                role="img"
+                aria-label="Paisagem urbana de Osaka com movimento e construções características no Japão"
+              ></div>
+            </header>
+
+            <h3>Osaka</h3>
+
+            <p>
+              Osaka é uma cidade agitada e moderna no Japão. A cidade é famosa
+              por sua gastronomia deliciosa e por ser um excelente ponto de
+              partida para explorar outras cidades japonesas próximas.
+            </p>
+
+            <footer>
+              <a
+                href="#"
+                class="button"
+                target="_blank"
+                title="Ver detalhes sobre o destino Osaka"
+                >Ver detalhes</a
+              >
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- PAGAMENTO -->
+      <section class="payment" aria-labelledby="titulo-pagamento">
+        <div class="section-title">
+          <h2>Pagamento</h2>
+          <hr />
+        </div>
+
+        <div class="content-container travel-packages">
+          <!-- SESSAO TEXTO -->
+          <div class="text-content">
+            <h3>R$7500</h3>
+            <h4>Em até 12x!</h4>
+            <p>
+              Viaje pagando em até 12 parcelas no cartão, à vista no crédito com
+              5% de desconto ou no Pix com 10% de desconto!
+            </p>
+
+            <footer>
+              <a
+                href="#"
+                class="button"
+                target="_blank"
+                title="Ver detalhes sobre o destino Japão"
+                >Ver detalhes</a
+              >
+            </footer>
+          </div>
+          <!-- SESSAO IMAGEM -->
+          <div class="img-content">
+            <div
+              class="img-temple"
+              role="img"
+              aria-label="Templo tradicional japonês vermelho com telhado escuro e detalhes dourados sob céu azul claro"
+            ></div>
+            <div
+              class="img-tower"
+              role="img"
+              aria-label="Torre Tsutenkaku iluminada a azul à noite entre letreiros coloridos em Osaka, Japão"
+            ></div>
+            <div
+              class="img-people-japao"
+              role="img"
+              aria-label="Pessoa com traje tradicional branco e guarda-chuva japonês a caminhar entre portões torii cor de laranja"
+            ></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- DEPOIMENTO -->
+      <section class="testimonials" aria-labelledby="titulo-depoimentos">
+        <div class="section-title">
+          <h2>Depoimentos</h2>
+          <hr />
+        </div>
+
+        <div class="testimonials-grid">
+          <article>
+            <header>
+              <p>
+                Tive uma experiência inesquecível. O pacote Japão me permitiu explorar  de templos antigos a cidades modernas. E o valor coube no bolso, recomendo!
+              </p>
+            </header>
+            <footer class="testimonials-container">
+              <img
+                class="img-testimonials"
+                src="img/tablet/page-destino/avatar-julio.png"
+                alt="Retrato de Júlio Garibaldi homem jovem branco de cabelo castanho curto, óculos escuros e camisola de riscas cinzentas e brancas, a sorrir ao ar livre com vegetação desfocada ao fundo"
+              />
+              <div class="profile-content">
+                <h3>Júlio Garibaldi</h3>
+                <div class="rating">
+                  <span class="star" aria-hidden="true">★</span>
+                  <span class="star" aria-hidden="true">★</span>
+                  <span class="star" aria-hidden="true">★</span>
+                  <span class="star" aria-hidden="true">★</span>
+                  <span class="star" aria-hidden="true">★</span>
+                </div>
+              </div>
+            </footer>
+          </article>
+
+          <article>
+            <header>
+              <p>
+                Minha viagem para Tóquio foi incrível. O itinerário
+                personalizado me permitiu muito em pouco tempo. Excedeu minhas
+                expectativas e já quero viajar com a Jornada novamente!
+              </p>
+            </header>
+            <footer class="testimonials-container">
+              <img
+                class="img-testimonials"
+                src="img/tablet/page-destino/avatar-lucia.png"
+                alt="Retrato de Lúcia S. Rabello mulher jovem de cabelos castanhos compridos e soltos, com uma fita vermelha estampada na cabeça e batom vermelho, a sorrir com luzes coloridas desfocadas ao fundo"
+              />
+              <div class="profile-content">
+                <h3>Lúcia S. Rabello</h3>
+                <div class="rating">
+                  <span class="star" aria-hidden="true">★</span>
+                  <span class="star" aria-hidden="true">★</span>
+                  <span class="star" aria-hidden="true">★</span>
+                  <span class="star" aria-hidden="true">★</span>
+                  <span class="star" aria-hidden="true">★</span>
+                </div>
+              </div>
+            </footer>
+          </article>
+
+          <article>
+            <header>
+              <p>
+                Minha viagem para Osaka foi inesquecível! A Jornada organizou
+                tudo de forma perfeita, recomendo de olhos fechados!
+              </p>
+            </header>
+            <footer class="testimonials-container">
+              <img
+                class="img-testimonials"
+                src="img/tablet/page-destino/avatar-olga.png"
+                alt="Retrato de Olga dos Reis mulher negra com cabelo curto e escuro apanhado em volume, blusa estampada e sorriso suave, com uma parede de tijolo desfocada ao fundo"
+              />
+              <div class="profile-content">
+                <h3>Olga dos Reis</h3>
+                <div class="rating">
+                  <span class="star" aria-hidden="true">★</span>
+                  <span class="star" aria-hidden="true">★</span>
+                  <span class="star" aria-hidden="true">★</span>
+                  <span class="star" aria-hidden="true">★</span>
+                  <span class="star" aria-hidden="true">★</span>
+                </div>
+              </div>
+            </footer>
+          </article>
+        </div>
+      </section>
+    </main>
+
+ <!-- RODAPE -->
+    <div
+      class="travel-packages-footer-img"
+      role="img"
+      aria-label="Três mulheres vistas de costas a caminhar lado a lado com quimonos florais coloridos e cabelos apanhados por uma rua estreita de pedra ladeada por casas tradicionais de madeira no Japão"
+    ></div>
+    <footer class="footer" aria-label="Rodapé da Jornada Viagens">
+      <div class="footer-main">
+        <div class="footer-content">
+          <img
+            class="footer-logo"
+            src="./img/logo-branco-com-tagline.png"
+            alt="Jornada Viagens — logotipo com ícone de bússola"
+          />
+          <div class="footer-info">
+            <p>Horário de atendimento: 08h - 20h (Segunda a Sábado)</p>
+
+            <p>Desenvolvido por Alura. Projeto fictício sem fins comerciais.</p>
+          </div>
+        </div>
+
+        <div class="footer-social">
+          <p>Acesse nossas redes:</p>
+
+          <a
+            href="#"
+            target="_blank"
+            aria-label="Falar pelo WhatsApp da Jornada Viagens"
+            title="Falar pelo WhatsApp"
+          >
+            <img src="img/whatsapp-PNG.png" alt="Ícone do WhatsApp" />
+          </a>
+
+          <a
+            href="#"
+            target="_blank"
+            aria-label="Visitar o Instagram da Jornada Viagens"
+            title="Visitar o Instagram do Jornada Viagens"
+          >
+            <img src="img/instragam-PNG.png" alt="Ícone do Instagram" />
+          </a>
+
+          <a
+            href="#"
+            target="_blank"
+            aria-label="Visitar o Twitter da Jornada Viagens"
+            title="Visitar o Twitter do Jornada Viagens"
+          >
+            <img src="img/twiter-PNG.png" alt="Ícone do Twitter" />
+          </a>
+        </div>
+      </div>
+    </footer>
+    
+  </body>
+</html>
