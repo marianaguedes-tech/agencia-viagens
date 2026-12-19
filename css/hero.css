@@ -14,7 +14,6 @@
   text-align: center;
 }
 
-
 /* PACOTES DE VIAGENS */
 .travel-packages-hero-img {
   height: 460px;
@@ -36,7 +35,8 @@
 }
 
 .travel-packages-hero-img hr,
-.blogpost-hero-img hr {
+.blogpost-hero-img hr,
+.contato-hero-img hr {
   width: 180px;
   height: 4px;
   background-color: var(--secondary-color);
@@ -45,7 +45,8 @@
 }
 
 .travel-packages-hero-img p,
-.blogpost-hero-img p {
+.blogpost-hero-img p,
+.contato-hero-img P {
   margin: 0 0 65px 24px;
   font-weight: var(--text-weight);
   font-size: 20px;
@@ -63,6 +64,25 @@
   margin: 0 0 88px;
 }
 
+/* PAGINA CONTATO */
+.contato-hero-img {
+  height: 460px;
+  width: 100%;
+  background-image: url(../img/mobile/contato/banner-contato.png);
+  background-size: cover;
+  padding: 0;
+  margin: 0 0 88px;
+}
+
+.contato-hero-img h1 {
+  font-family: "Montserrat-bold", sans-serif;
+  padding: 81px 24px 0;
+  font-size: 48px;
+  line-height: 100%;
+  text-align: left;
+  color: var(--text-secondary-color);
+}
+
 /* TABLET */
 @media screen and (min-width: 768px) {
   .hero-img {
@@ -78,33 +98,39 @@
 
   .travel-packages-hero-img {
     height: 620px;
-  background-image: url(../img/tablet/page-destino/banner-destino.png);
-  } 
-  
+    background-image: url(../img/tablet/page-destino/banner-destino.png);
+  }
+
   .travel-packages-hero-img h1,
-  .blogpost-hero-img h1 {
-  padding: 210px 0 20px 120px;
-}
+  .blogpost-hero-img h1,
+  .contato-hero-img h1 {
+    padding: 210px 0 20px 120px;
+  }
 
-.travel-packages-hero-img hr,
-.blogpost-hero-img hr {
-  margin: 0 0 32px 120px;
-}
+  .travel-packages-hero-img hr,
+  .blogpost-hero-img hr,
+  .contato-hero-img hr {
+    margin: 0 0 32px 120px;
+  }
 
-.travel-packages-hero-img p,
-.blogpost-hero-img p {
-  margin: 0 70px 0 120px;
-  font-size: 32px;
-  line-height: 150%;
-}
+  .travel-packages-hero-img p,
+  .blogpost-hero-img p,
+  .contato-hero-img p {
+    margin: 0 70px 0 120px;
+    font-size: 32px;
+    line-height: 150%;
+  }
 
-.blogpost-hero-img {
+  .blogpost-hero-img {
     height: 620px;
-  background-image: url(../img/tablet/page-blog/banner-blog.png);
-  } 
+    background-image: url(../img/tablet/page-blog/banner-blog.png);
+  }
 
+  .contato-hero-img {
+    height: 620px;
+    background-image: url(../img/tablet/page-contato/banner-contato.png);
+  }
 }
-
 
 /* DESKTOP */
 @media screen and (min-width: 1440px) {
@@ -119,20 +145,25 @@
   }
 
   .travel-packages-hero-img {
-  background-image: url(../img/desktop/page-destino/banner-destinos.png);
-  } 
+    background-image: url(../img/desktop/page-destino/banner-destinos.png);
+  }
 
   .travel-packages-hero-img h1,
-  .blogpost-hero-img h1 {
-  padding: 158px 0 20px 120px;
-}
-.travel-packages-hero-img p,
-.blogpost-hero-img p {
-  margin: 0 742px 0 120px;
-}
+  .blogpost-hero-img h1,
+  .contato-hero-img h1 {
+    padding: 158px 0 20px 120px;
+  }
+  .travel-packages-hero-img p,
+  .blogpost-hero-img p,
+  .contato-hero-img p {
+    margin: 0 742px 0 120px;
+  }
 
-.blogpost-hero-img {
-  background-image: url(../img/desktop/page-blog/banner-blog.png);
-  } 
+  .blogpost-hero-img {
+    background-image: url(../img/desktop/page-blog/banner-blog.png);
+  }
 
+  .contato-hero-img {
+    background-image: url(../img/desktop/page-contato/banner-contato.png);
+  }
 }
