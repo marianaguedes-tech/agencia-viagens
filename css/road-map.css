@@ -1,0 +1,102 @@
+.blogpost-roteiro h3 {
+  font-family: "Montserrat-bold", sans-serif;
+  margin: 32px 0 24px 24px;
+  font-size: 28px;
+  line-height: 100%;
+  text-align: left;
+}
+
+.blogpost-roteiro p {
+  padding: 0 24px;
+  font-weight: var(--text-weight);
+  font-size: 20px;
+  line-height: 32px;
+}
+
+.blogpost-img-restaurant {
+  width: 312px;
+  height: 360px;
+  background-image: url(../img/mobile/page-blog/tokyo-1.png);
+  margin: 24px auto 8px;
+}
+
+.blogpost-img-tokyo {
+  width: 312px;
+  height: 360px;
+  background-image: url(../img/mobile/page-blog/tokyo-2.png);
+  margin: 24px auto 8px;
+}
+
+.blogpost-roteiro .label {
+  padding: 0 24px;
+  font-weight: var(--text-weight);
+  font-size: 14px;
+  line-height: 28px;
+}
+
+@media screen and (min-width: 768px) {
+  .blogpost-roteiro {
+    padding: 0 60px;
+  }
+  .blogpost-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-content: space-between;
+    align-items: start;
+    gap: 24px;
+  }
+
+  .blogpost-roteiro h3 {
+    margin: 32px 0 24px;
+  }
+
+  .blogpost-roteiro p {
+    padding: 0;
+    margin: 0;
+  }
+
+  .blogpost-img-restaurant {
+    background-image: url(../img/tablet/page-blog/tokyo-1.png);
+  }
+
+  .blogpost-img-tokyo {
+    width: 648px;
+    height: 300px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-image: url(../img/tablet/page-blog/tokyo-2.png);
+  }
+
+  .blogpost-roteiro .label {
+    padding: 0;
+    font-weight: var(--text-weight);
+    font-size: 14px;
+    line-height: 28px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .blogpost-roteiro {
+    padding: 0 120px;
+  }
+
+  .blogpost-roteiro h3 {
+    margin: 32px 0 24px;
+  }
+
+  .blogpost-roteiro p {
+    padding: 0;
+    margin: 0;
+  }
+
+  .blogpost-img-restaurant {
+    width: 588px;
+    background-image: url(../img/desktop/page-blog/tokyo-1.png);
+    margin: 0;
+  }
+
+  .blogpost-img-tokyo {
+    width: 1200px;
+    background-image: url(../img/desktop/page-blog/tokyo-2.png);
+  }
+}
