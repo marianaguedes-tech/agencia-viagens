@@ -34,6 +34,7 @@
   width: 312px;
 }
 
+/* TABLET E DESKTOP */
 @media screen and (min-width: 768px) {
   .category .section-title h2 {
     width: 100%;

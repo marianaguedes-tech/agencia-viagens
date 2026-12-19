@@ -44,6 +44,7 @@
   line-height: 32px;
 }
 
+/* TABLET */
 @media screen and (min-width: 768px) {
   .testimonials header p {
     margin: 0 60px;
@@ -54,6 +55,7 @@
   }
 }
 
+/* DESKTOP */
 @media screen and (min-width: 1440px) {
   .testimonials-grid {
     display: grid;
@@ -69,7 +71,7 @@
   .testimonials header p {
     margin: 0;
   }
-  
+
   .testimonials-container {
     padding: 0;
   }

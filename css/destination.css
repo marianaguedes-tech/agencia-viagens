@@ -44,6 +44,7 @@
   display: block;
 }
 
+/* TABLET */
 @media screen and (min-width: 768px) {
   .destination .section-title h2 {
     width: 100%;
@@ -76,6 +77,8 @@
   }
 }
 
+
+/* DESKTOP */
 @media screen and (min-width: 1440px) {
   .items header {
     display: flex;
