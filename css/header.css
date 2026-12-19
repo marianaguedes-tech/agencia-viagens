@@ -55,6 +55,12 @@ nav {
   font-size: 24px;
 }
 
+.list-menu a.active {
+  text-decoration: underline;
+  text-underline-offset: 4px; /* afasta ligeiramente a linha do texto */
+  text-decoration-thickness: 1.5px; /* espessura da linha (opcional) */
+}
+
 /* TABLET */
 @media screen and (min-width: 768px) {
   .navigation-menu {
