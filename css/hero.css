@@ -14,9 +14,8 @@
   text-align: center;
 }
 
-/* ... */
 
-/* PAGINA - PACOTES DE VIAGENS */
+/* PACOTES DE VIAGENS */
 .travel-packages-hero-img {
   height: 460px;
   width: 100%;
@@ -51,6 +50,7 @@
   color: var(--text-secondary-color);
 }
 
+/* TABLET */
 @media screen and (min-width: 768px) {
   .hero-img {
     height: 620px;
@@ -62,9 +62,6 @@
     font-size: 32px;
   }
 
-  /* ... */
-
-/* PAGINA - PACOTES DE VIAGENS */
   .travel-packages-hero-img {
     height: 620px;
   background-image: url(../img/tablet/page-destino/banner-destino.png);
@@ -87,7 +84,7 @@
 }
 
 
-
+/* DESKTOP */
 @media screen and (min-width: 1440px) {
   .hero-img {
     height: 620px;
@@ -99,9 +96,6 @@
     font-size: 32px;
   }
 
-   /* ... */
-
-/* PAGINA - PACOTES DE VIAGENS */
   .travel-packages-hero-img {
   background-image: url(../img/desktop/page-destino/banner-destinos.png);
   } 

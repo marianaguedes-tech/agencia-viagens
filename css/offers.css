@@ -63,6 +63,7 @@
   background-size: cover;
 }
 
+/* TABLET */
 @media screen and (min-width: 768px) {
   .offers-card {
     flex-direction: row;
@@ -71,6 +72,7 @@
   }
 }
 
+/* DESKTOP */
 @media screen and (min-width: 1440px) {
   .card {
     width: 588px;
