@@ -34,6 +34,7 @@
   line-height: 28px;
 }
 
+/* TABLET */
 @media screen and (min-width: 768px) {
   .blogpost-roteiro {
     padding: 0 60px;
@@ -75,6 +76,7 @@
   }
 }
 
+/* DESKTOP */
 @media screen and (min-width: 1440px) {
   .blogpost-roteiro {
     padding: 0 120px;
