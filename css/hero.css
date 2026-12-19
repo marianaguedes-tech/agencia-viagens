@@ -14,6 +14,43 @@
   text-align: center;
 }
 
+/* ... */
+
+/* PAGINA - PACOTES DE VIAGENS */
+.travel-packages-hero-img {
+  height: 460px;
+  width: 100%;
+  background-image: url(../img/mobile/page-destino/banner-destino.png);
+  background-size: cover;
+  padding: 0;
+  margin: 0;
+}
+
+.travel-packages-hero-img h1 {
+  font-family: "Montserrat-bold", sans-serif;
+  padding: 64px 24px 0;
+  font-size: 48px;
+  line-height: 100%;
+  text-align: left;
+  color: var(--text-secondary-color);
+}
+
+.travel-packages-hero-img hr {
+  width: 180px;
+  height: 4px;
+  background-color: var(--secondary-color);
+  border: none;
+  margin: 16px 0 32px 24px;
+}
+
+.travel-packages-hero-img p {
+  margin: 0 0 65px 24px;
+  font-weight: var(--text-weight);
+  font-size: 20px;
+  line-height: 32px;
+  color: var(--text-secondary-color);
+}
+
 @media screen and (min-width: 768px) {
   .hero-img {
     height: 620px;
